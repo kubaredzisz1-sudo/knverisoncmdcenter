@@ -1,0 +1,38 @@
+{
+  "generatedAt": "2026-06-15T01:38:05Z",
+  "_note": "Live feed for the original Command Center app. clients.kn overrides the KN ads object (Ee); clients.ds overrides DS setter/actual (Te). Other tabs keep the app's baked data until a live source exists.",
+  "clients": {
+    "kn": {
+      "totalSpend": 2134.19,
+      "totalRegs": 880,
+      "avgCPR": 2.43,
+      "avgCTR": 8.20,
+      "topAds": [
+        { "name": "WEBINAR - CAMPAGIN", "spend": 2075.40, "regs": 859, "cpl": 2.42, "ctr": 8.25, "status": "Active" },
+        { "name": "WEBINAR - TESTING", "spend": 58.79, "regs": 21, "cpl": 2.80, "ctr": 6.48, "status": "Active" }
+      ],
+      "live": {
+        "account": "1711888315950237",
+        "last7": { "window": "Jun 7 – Jun 13, 2026", "spend": 2134.19, "registrations": 880, "cpr": 2.43, "ctr": 8.20, "frequency": 1.20 },
+        "yesterday": { "window": "Jun 13, 2026", "spend": 303.00, "registrations": 136, "cpr": 2.23, "ctr": 7.72, "frequency": 1.09 }
+      }
+    },
+    "ds": {
+      "actual": 0,
+      "setter": { "convos": 157, "booked": 0, "showed": 0, "closed": 0, "outbounds": 105 },
+      "contentMix": {
+        "TOF": 42, "MOF": 323, "BOF": 4, "total": 369, "days": 90,
+        "sheet": "DS Content — Classified",
+        "sheetId": "1XURGPcdUYZ5qj4Q-y8b3z6zMTQD6wdclFiO32SFHgfg",
+        "asOf": "2026-06-03"
+      },
+      "live": {
+        "source": "Sales & Cash Tracker (Annual Dashboard tab)",
+        "month": "June",
+        "target": 20000,
+        "thisMonth": { "cashCollected": 0, "dealsWon": 0, "closeRate": 0, "showRate": 0 },
+        "ytd": { "cashCollected": 0, "closeRate": 0 }
+      }
+    }
+  }
+}

@@ -1,0 +1,12 @@
+# Netlify config for the Command Center dashboard.
+# Pure static site: everything lives in /public, including data.json.
+# No serverless functions, no secrets.
+
+[build]
+  publish = "public"
+
+# data.json must never be cached — it IS the live data.
+[[headers]]
+  for = "/data.json"
+  [headers.values]
+    cache-control = "no-store"

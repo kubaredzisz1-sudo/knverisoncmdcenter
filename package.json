@@ -1,0 +1,9 @@
+{
+  "name": "command-center-dashboard",
+  "version": "1.0.0",
+  "private": true,
+  "description": "One-screen daily dashboard for KN (Meta ads + funnel) and DS (content + sales/cash). Static site reading public/data.json, refreshed by the Cowork agent.",
+  "scripts": {
+    "dev": "npx serve public"
+  }
+}
